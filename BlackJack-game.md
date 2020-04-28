@@ -1,1 +1,3 @@
-test
+Game rules.
+
+Use case
