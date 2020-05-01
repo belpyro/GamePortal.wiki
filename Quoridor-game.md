@@ -1,7 +1,7 @@
 **1. Components**
-• one board (9х9)
-• 20 fences
-• 2 pawns
+* one board (9х9)
+* 20 fences
+* 2 pawns
 
 **2. Object of the Game**
 To be the first to reach the line opposite to one's base line.
