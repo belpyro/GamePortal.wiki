@@ -1,3 +1,3 @@
-# Game rules
+### Game rules
 
-# Use case
+### Use case
