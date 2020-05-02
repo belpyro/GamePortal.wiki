@@ -92,4 +92,5 @@ When each player's bet is settled, the dealer gathers in that player's cards and
 The dealer continues to deal from the shoe until coming to the plastic insert card, which indicates that it is time to reshuffle.
  Once that round of play is over, the dealer shuffles all the cards, prepares them for the cut, places the cards in the shoe,
  and the game continues. 
-![Game diagram](https://ibb.co/P65qF8W)
+
+https://ibb.co/P65qF8W
