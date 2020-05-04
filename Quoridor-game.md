@@ -17,7 +17,7 @@ The pawns must bypass the fences. If, while you move, you face your opponent's p
 ### **5. Positioning of the fences**
 Walls are flat two-space-wide pieces which can be placed between 2 sets of 2 squares. The fences can be used to facilitate the player’s progress or to impede that of the opponent, however, an access to the goal line must always be left open.
 
-
+![](http://prntscr.com/sakyq6)
 
 
 
