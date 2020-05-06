@@ -8,4 +8,4 @@ Rules
 7. If player make a mistake during typing, he should return and correct this mistake.
 
 
-![](https://github.com/belpyro/GamePortal/blob/touchtypegame/TypeTouch%20Use%20Case.jpg?raw=true)
+![](https://drive.google.com/open?id=1sm5zqANUF-dG8lTLDJixmsNXaqf7MBrO)
