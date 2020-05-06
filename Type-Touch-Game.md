@@ -1,11 +1,28 @@
 Rules
-1. Each player can play as a guest or log in.
-2. Each player can see global statistics about all registered players
-3. Only loged in players can see statistic about him.
-4. Each player can choose text level of game.
-5. Based on this level system will generate text of game.
-6. After start button pressed, text will arrives. Player should type text as fast as it possible.
-7. If player make a mistake during typing, he should return and correct this mistake.
+1. Each guest, user, premium user and admin can play the game. If guest will play the game, he must choose difficulty.
+2. Each guest, user, premium user and admin can see Global Rates.
+3. Each guest can register to create his account. During registration captcha cheking must be passed. After registration e-mail with information will be send.(if smth goes wrong with email - it will not damage registration process)
+4. Each guest can Log In to enter to his account. During registration captcha cheking must be passed. 
+5. In case if guest forgot his password, he can choose option to sent him information about password to e-mail on the Log In page. In that case e-mail with password will be send to his email. 
+6. Only user/premium user and admin can see Personal Rate.
+7. Only  user/premium and admin can use settings. In this settings he can:
+   a)change his nickname
+   b)change his avatar
+   c)change his password 
+   d)choose level of text(low level by default).
+8. After password is changed an email with new password will be send.(if smth goes wrong with email - password will be changed anyway)
+9. User can be upgrated to premium user by chosing "Go premium"(Premium users and admins - allready premium). After that they should pay 3$. After that an email with congratulations will be send.(if smth goes wrong with email - user become premium anyway)
+10. Premium means - free from advertisings.
+11. Only admin can open admin room. 
+12. In admin room it's possible: 
+    a) to watch special admin statistics.
+    b) to delete user
+    c) to make each user premium
+    d) to make each user admin
+    e) to make each admin user
 
 
-![image](https://drive.google.com/open?id=1sm5zqANUF-dG8lTLDJixmsNXaqf7MBrO)
+
+
+
+![image](https://drive.google.com/uc?export=view&id=1sm5zqANUF-dG8lTLDJixmsNXaqf7MBrO)
