@@ -8,4 +8,4 @@ Rules
 7. If player make a mistake during typing, he should return and correct this mistake.
 
 
-![](https://drive.google.com/open?id=1sm5zqANUF-dG8lTLDJixmsNXaqf7MBrO)
+![image](https://drive.google.com/open?id=1sm5zqANUF-dG8lTLDJixmsNXaqf7MBrO)
