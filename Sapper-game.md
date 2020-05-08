@@ -17,3 +17,4 @@
 * Right-clicking twice will give you a question mark symbol which can be useful if you are unsure about a square
 
 ##UC diagram
+![UC Diagram](https://i.paste.pics/5fe7f2a574b1469d5df588f3d42da82c.png)
