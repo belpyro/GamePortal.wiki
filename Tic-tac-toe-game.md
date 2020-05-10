@@ -16,4 +16,4 @@ MODERATION:
 - moderator able to change the result of the game, this will affect both gamers
 - moderation will be able to grant you moderator permissions
 
-![UML](https://user-images.githubusercontent.com/13117579/81512031-1ba41580-9326-11ea-8845-839966f1262a.png)
+![UML](https://user-images.githubusercontent.com/13117579/81512084-82293380-9326-11ea-82aa-b7c4a944871a.png)
