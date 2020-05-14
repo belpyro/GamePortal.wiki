@@ -18,8 +18,7 @@ When all of the squares that one your ships occupies have been hit, the ship wil
 As soon as all of one player's ships have been sunk, the game ends.
 
 ***
-![3](https://djlxqg.db.files.1drv.com/y4mGBFxV_4ICUkQzqn63zHi0tSO3YSLrVjthu8otp0cSOeZo6lIkzjBQU43-zL1YVuQshbz07dC66ZS04raq9gIM4BLlXJlO7xHGlJhqjtUrfW7Y9x7xgz6CLA8TNTrsYOkGbgJB8dNrnUZQwWjgmY7DBi-gCSZthSIyZSiip-VMZHo-zebKvAy63yFrySOgQG3ukL6_QyuY59cjd8YnG-5gQ?width=659&height=571&cropmode=none)
-
 
 **UC diagram.**
-![Battleship UC diagram](https://o1abhg.db.files.1drv.com/y4mYpOHobQJqdMtX7iDZzg6ZTMlvuM8ZkS5VyPeKH40En6XmXTctnNsHEdJ9rDC1Z1jVJtgfxwsLBAMee7lcUBpcXEWEq85K6f_os9qxG7w4ZDnxe775O7rbKDCFiZFQeRGc1dv7I2LXrfQBSidUm65WtO3xDifC-Q7pGyaC6UxvFf-FD68O5cIlAefkTqZHASBcWlk40nMzGZtNiQlCqpCFA?width=721&height=682&cropmode=none)
+![Battleship UC diagram](https://djlxqg.db.files.1drv.com/y4mGBFxV_4ICUkQzqn63zHi0tSO3YSLrVjthu8otp0cSOeZo6lIkzjBQU43-zL1YVuQshbz07dC66ZS04raq9gIM4BLlXJlO7xHGlJhqjtUrfW7Y9x7xgz6CLA8TNTrsYOkGbgJB8dNrnUZQwWjgmY7DBi-gCSZthSIyZSiip-VMZHo-zebKvAy63yFrySOgQG3ukL6_QyuY59cjd8YnG-5gQ?width=659&height=571&cropmode=none)
+ASBcWlk40nMzGZtNiQlCqpCFA?width=721&height=682&cropmode=none)
