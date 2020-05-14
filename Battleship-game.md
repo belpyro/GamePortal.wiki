@@ -21,4 +21,4 @@ As soon as all of one player's ships have been sunk, the game ends.
 
 **UC diagram.**
 ![Battleship UC diagram](https://djlxqg.db.files.1drv.com/y4mGBFxV_4ICUkQzqn63zHi0tSO3YSLrVjthu8otp0cSOeZo6lIkzjBQU43-zL1YVuQshbz07dC66ZS04raq9gIM4BLlXJlO7xHGlJhqjtUrfW7Y9x7xgz6CLA8TNTrsYOkGbgJB8dNrnUZQwWjgmY7DBi-gCSZthSIyZSiip-VMZHo-zebKvAy63yFrySOgQG3ukL6_QyuY59cjd8YnG-5gQ?width=659&height=571&cropmode=none)
-ASBcWlk40nMzGZtNiQlCqpCFA?width=721&height=682&cropmode=none)
+
