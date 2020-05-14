@@ -18,6 +18,8 @@ When all of the squares that one your ships occupies have been hit, the ship wil
 As soon as all of one player's ships have been sunk, the game ends.
 
 ***
+![22](<img src="https://djlxqg.db.files.1drv.com/y4mGBFxV_4ICUkQzqn63zHi0tSO3YSLrVjthu8otp0cSOeZo6lIkzjBQU43-zL1YVuQshbz07dC66ZS04raq9gIM4BLlXJlO7xHGlJhqjtUrfW7Y9x7xgz6CLA8TNTrsYOkGbgJB8dNrnUZQwWjgmY7DBi-gCSZthSIyZSiip-VMZHo-zebKvAy63yFrySOgQG3ukL6_QyuY59cjd8YnG-5gQ?width=659&height=571&cropmode=none" width="659" height="571" />)
+
 ![uc](<iframe src="https://onedrive.live.com/embed?cid=506E4F485AC57565&resid=506E4F485AC57565%218203&authkey=AHihIPZcyzkRBKw" width="98" height="120" frameborder="0" scrolling="no"></iframe>)
 
 
