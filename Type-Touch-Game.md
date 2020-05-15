@@ -24,9 +24,7 @@
 
 
 
-
-
-![image](https://drive.google.com/uc?export=view&id=1sg7AlqsljLjhiLOdSBqPfvYGIkHqgk4w)
+![image](https://drive.google.com/uc?export=view&id=1B3WuKisz5t5DhX_-aDSlwPWTeczdab7l)
 
 ## Methods
 ### RegisterUserController Methods
